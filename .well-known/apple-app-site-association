@@ -1,0 +1,15 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["UT985LBA5K.au.chompchamp"],
+        "components": [
+          {
+            "/": "/chompchamp/",
+            "comment": "Shared mark links and the planner page"
+          }
+        ]
+      }
+    ]
+  }
+}
